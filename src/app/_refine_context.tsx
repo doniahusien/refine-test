@@ -38,6 +38,16 @@ export const RefineContext = ({ children }: RefineContextProps) => {
               },
             },
             {
+              name: "users",
+              list: "/users",
+              create: "/users/create",
+              edit: "/users/edit/:id",
+              show: "/users/show/:id",
+              meta: {
+                canDelete: true,
+              },
+            },
+            {
               name: "categories",
               list: "/categories",
               create: "/categories/create",

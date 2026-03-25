@@ -53,8 +53,6 @@ export default function CategoryList() {
   });
 
   return (
-    <ListView>
       <DataTable table={table} />
-    </ListView>
   );
 }
